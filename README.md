@@ -4,7 +4,7 @@
 
 ## 怎么打开
 
-直接访问 GitHub Pages 地址：`https://<你的 GitHub 用户名>.github.io/<仓库名>/`。
+线上地址：**https://suibook.github.io/jiadedigao-demo/** · 源码仓库：https://github.com/suibook/jiadedigao-demo
 
 ## 三条推荐体验路线
 
